@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff7fa">
+<title>RevJoy — A little place for our love</title>
+<style>
+:root{--pink:#d86b91;--deep:#8f3e60;--soft:#fff1f6;--ink:#49333c;--muted:#876d78}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffafc;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px clamp(20px,6vw,76px);position:absolute;top:0;width:100%;z-index:2}
+.brand{font-size:1.25rem;letter-spacing:.08em;color:var(--deep)}nav a{color:var(--deep);text-decoration:none;margin-left:22px;font:500 .9rem Arial,sans-serif}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:120px 22px 80px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 15% 20%,#ffe1ec 0,transparent 38%),radial-gradient(ellipse at 90% 80%,#f8dbe6 0,transparent 36%),linear-gradient(135deg,#fffafd,#fff0f5)}
+.hero:before,.hero:after{content:"♡";position:absolute;color:#e8a9bf;opacity:.35;font-size:clamp(100px,20vw,230px);transform:rotate(-18deg)}.hero:before{left:-30px;top:22%}.hero:after{right:-20px;bottom:5%;transform:rotate(16deg)}
+.hero-inner{max-width:760px;position:relative;z-index:1}.eyebrow{font:600 .75rem Arial,sans-serif;letter-spacing:.28em;text-transform:uppercase;color:var(--pink)}
+h1{font-size:clamp(3.2rem,9vw,6.8rem);font-weight:400;line-height:.98;margin:20px 0;color:var(--deep)}h1 em{font-weight:400;color:var(--pink)}
+.lead{font-size:clamp(1.1rem,2.5vw,1.35rem);line-height:1.8;color:var(--muted);max-width:570px;margin:25px auto 34px}
+.button{display:inline-block;background:var(--pink);color:white;text-decoration:none;border-radius:40px;padding:15px 28px;font:600 .88rem Arial,sans-serif;letter-spacing:.04em;box-shadow:0 10px 25px #d86b9133}
+section{padding:85px 22px}.section-inner{max-width:1050px;margin:auto}.section-head{text-align:center;margin-bottom:42px}.section-head h2{font-size:clamp(2.2rem,5vw,3.3rem);font-weight:400;color:var(--deep);margin:12px 0}.section-head p{font:1rem/1.7 Arial,sans-serif;color:var(--muted)}
+.memory-panel{background:white;border:1px solid #f4dce5;border-radius:26px;padding:clamp(25px,5vw,55px);text-align:center;box-shadow:0 18px 55px #9c526d0c}
+.heart{font-size:2.4rem;color:var(--pink)}.memory-panel h3{font-size:2rem;font-weight:400;color:var(--deep);margin:15px 0}.memory-panel p{font:1rem/1.8 Arial,sans-serif;color:var(--muted);max-width:620px;margin:0 auto}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile{min-height:220px;border-radius:20px;background:linear-gradient(145deg,#fff0f5,#f9dce7);border:1px solid #f2d5e0;display:grid;place-items:center;text-align:center;padding:20px;color:#a65b79}.tile span{font-size:2rem}.tile p{font: .9rem Arial,sans-serif;line-height:1.5}
+.note{background:var(--soft);text-align:center}.note blockquote{font-size:clamp(1.6rem,4vw,2.5rem);line-height:1.4;color:var(--deep);max-width:800px;margin:0 auto 20px}.note small{font: .8rem Arial,sans-serif;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+footer{text-align:center;padding:35px 20px;color:var(--muted);font: .85rem Arial,sans-serif}footer b{color:var(--pink)}
+@media(max-width:700px){nav{padding:18px 20px}nav a{margin-left:12px;font-size:.78rem}.gallery{grid-template-columns:1fr}.tile{min-height:170px}.hero{min-height:86vh}}
+</style>
+</head>
+<body>
+<nav><div class="brand">♡ REVJOY</div><div><a href="#story">Our story</a><a href="#gallery">Gallery</a></div></nav>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">A little place made with love</div>
+  <h1>For you,<br><em>Joy.</em></h1>
+  <p class="lead">Some people make ordinary days feel special. This little corner of the internet is here to celebrate you, our memories, and every beautiful moment still waiting for us.</p>
+  <a class="button" href="#gallery">Explore our memories&nbsp; ♡</a>
+ </div>
+</header>
+<section id="story"><div class="section-inner"><div class="section-head"><div class="eyebrow">A note from the heart</div><h2>Our story, our moments</h2><p>A space for the little things that mean everything.</p></div>
+<div class="memory-panel"><div class="heart">♡</div><h3>To my favourite person</h3><p>May this page always remind you that you are cherished. Every photograph has a story, every memory has a feeling, and there are still so many chapters for us to write together.</p></div></div></section>
+<section id="gallery" style="background:#fff5f8"><div class="section-inner"><div class="section-head"><div class="eyebrow">The memories we keep</div><h2>Our photo gallery</h2><p>Your favourite pictures will live here.</p></div>
+<div class="gallery">
+ <div class="tile"><div><span>♡</span><p>Our first memories<br><small>Photos coming soon</small></p></div></div>
+ <div class="tile"><div><span>✿</span><p>Beautiful moments<br><small>Photos coming soon</small></p></div></div>
+ <div class="tile"><div><span>♡</span><p>More memories to make<br><small>Photos coming soon</small></p></div></div>
+</div></div></section>
+<section class="note"><div class="section-inner"><blockquote>“If I had to choose all over again, I'd still choose you.”</blockquote><small>With love, always ♡</small></div></section>
+<footer>Made with <b>♡</b> for Joy · RevJoy</footer>
+</body></html>
